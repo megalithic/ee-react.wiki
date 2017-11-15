@@ -1,4 +1,4 @@
-# Eezy Editor
+# Eezy Editor Setup, Usage, and More
 ### Requirements
 
 > `node` [8.x (latest LTS)](https://github.com/nodejs/Release#release-schedule) **required**.
