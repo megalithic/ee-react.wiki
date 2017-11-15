@@ -72,7 +72,7 @@ This is a compendium of all of the current features in the present day [eezy-edi
   - Add Shape(s)
   - Add Template
   - Import History
-- Download (has checkbox agreement in the prompt)
+- Download *(has checkbox agreement in the prompt)*
   - SVG
   - PNG
   - JPG
