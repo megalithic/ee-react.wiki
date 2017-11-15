@@ -4,7 +4,7 @@ This is a compendium of all of the current features in the present day [editor](
   - Tools
     - Select
       - Selection Size [H] [W]
-      - -
+      - ---
       - Fill Settings 
         - Color picker
         - Type [Solid/Linear/Radial]
