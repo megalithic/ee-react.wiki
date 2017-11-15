@@ -1,6 +1,6 @@
 This is a compendium of all of the current features in the present day [eezy-editor](https://github.com/eezyinc/eezy-editor) application.
 
-Home
+- Home
   - Tools
     - Select
     - Type
@@ -8,7 +8,7 @@ Home
     - Pen
     - Elements
     - Templates
-File
+- File
   - Import SVG
   - Import Photo
   - Save for Later (cmd+s)
@@ -17,7 +17,7 @@ File
   - Export History
   - Download SVG
   - Download PNG
-Edit
+- Edit
   - Group (cmd+g)
   - Ungroup (cmd+shift+g)
   - Select All
@@ -26,10 +26,10 @@ Edit
   - Select Same Stroke Width
   - Select Same Opacity
   - Convert Selected Text to Outlines
-Undo
-Redo
-Duplicate
-Admin
+- Undo
+- Redo
+- Duplicate
+- Admin
   - Save as Resources SVG
   - Save Test Resource Thumbnail
   - Add Template
@@ -38,8 +38,8 @@ Admin
   - Add Shape(s)
   - Add Template
   - Import History
-Download (has checkbox agreement in the prompt)
+- Download (has checkbox agreement in the prompt)
   - SVG
   - PNG
   - JPG
-Exit
+- Exit Editor
