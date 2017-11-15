@@ -1,4 +1,11 @@
 # Eezy Editor
+### Requirements
+
+> `node` [8.x (latest LTS)](https://github.com/nodejs/Release#release-schedule) **required**.
+>
+> `yarn` *optional*, but recommended.
+>
+> You can always check the included `.node-version` for the required `node` version for this and other node-based projects.
 
 ### Setup
 
