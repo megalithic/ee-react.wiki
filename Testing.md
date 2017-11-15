@@ -8,7 +8,9 @@ We use [Jest](https://facebook.github.io/jest/docs/en/tutorial-react.html) for u
 # macOS
 brew install --HEAD watchman
 ```
-## Integration Testing (*note:* the app must be running as well)
+## Integration Testing
+
+***NOTE:*** the app must be running as well
 
 ```sh
 yarn run cypress:open # gui test runner
