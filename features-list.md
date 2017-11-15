@@ -3,7 +3,36 @@ This is a compendium of all of the current features in the present day [eezy-edi
 - Home
   - Tools
     - Select
-      - Selection size [H] [W]
+      - Selection Size [H] [W]
+      - -
+      - Fill Settings 
+        - Color picker
+        - Type [Solid/Linear/Radial]
+      - Fill Transparency
+        - Slider
+      - -
+      - Stroke Settings
+        - Color picker
+        - Order [Above/Below]
+      - Stroke  Transparency
+        - Slider
+      - Stroke Size
+        - Slider
+      - -
+      - Arrange & Flip
+        - Raise (button)
+        - Lower (button)
+        - Flip-X (button)
+        - Flip-Y (button)
+        - Align Left Edges (button)
+        - Align Horizontal Centers (button)
+        - Align Right Edges (button)
+        - Align Top Edges (button)
+        - Align Vertical Centers (button)
+        - Align Bottom Edges (button)
+      - -
+      - Show Rulers (on/off toggle) - default: off
+      - Show Outlines (on/off toggle) - default: off
     - Type
     - Background
     - Pen
