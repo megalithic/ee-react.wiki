@@ -8,6 +8,10 @@ This is a compendium of all of the current features in the present day [eezy-edi
     - Pen
     - Elements
     - Templates
+    - Help
+  - Zoom (+/-)
+  - Zendesk Chat
+  - `This is a temporary file. [Sign up] or [Log in] to save your work.`
 - File
   - Import SVG
   - Import Photo
