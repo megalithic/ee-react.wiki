@@ -3,6 +3,7 @@ This is a compendium of all of the current features in the present day [eezy-edi
 - Home
   - Tools
     - Select
+      - Selection size [H] [W]
     - Type
     - Background
     - Pen
