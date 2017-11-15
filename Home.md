@@ -9,12 +9,12 @@
 
 ### Setup
 
-- [OS Dependencies](os-dependencies)
-- [Project Dependencies](project-dependencies)
+- [OS Dependencies](setup-os-dependencies)
+- [Project Dependencies](setup-project-dependencies)
 
 ### Development
 
-- [The Basics](the-basics)
+- [The Basics](development-basics)
 
 ### Testing
 
