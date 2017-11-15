@@ -2,8 +2,8 @@
 
 ### Setup
 
-- [OS dependencies]()
-- [Project dependencies]()
+- [OS dependencies](OS-dependencies)
+- [Project dependencies](Project-dependencies)
 
 ### Development
 
