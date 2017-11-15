@@ -18,9 +18,18 @@
 
 ### Testing
 
-### Deployment
+- [Testing Setup](testing#testing-setup)
+- [Unit Testing](testing#unit-testing)
+- [Integration Testing](testing#unit-testing)
+- [Editor Integrations](testing#editor-integrations)
+
+### Building/Deploying
+
+- Coming soon...
 
 ### Guides
+
+- Coming soon...
 
 ### Prior Art/Documentation
 
