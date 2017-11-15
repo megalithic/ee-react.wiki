@@ -25,4 +25,4 @@
 ### Prior Art/Documentation
 
 - [Research Documentation](https://docs.google.com/document/d/1Y2MX_53gnZbiIK0lk-D1YMsUhXekoUaKkbnZDuDSP90)
-- [Features list](Features-list)
+- [Features List](features-list)
