@@ -6,4 +6,4 @@ Application files all live under `./src/`.
 yarn start # fires up a handy dashboard for webpack stuff
 ```
 
-Open http://localhost:3000 in your browser to view the thing
+Open http://localhost:8000 in your browser to view the thing
